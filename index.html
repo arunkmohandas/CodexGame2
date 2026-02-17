@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Square Sprint - Endless Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <h1 class="game-title">Square Sprint</h1>
+
+      <section id="startScreen" class="overlay visible" aria-live="polite">
+        <h2>Ready to Run?</h2>
+        <p>Press <strong>Space</strong>, click, or tap to jump over obstacles.</p>
+        <button id="startBtn" class="action-btn">Start Game</button>
+      </section>
+
+      <section class="hud">
+        <span>Score:</span>
+        <span id="scoreValue">0</span>
+      </section>
+
+      <canvas id="gameCanvas" aria-label="Endless runner game"></canvas>
+
+      <section id="gameOverScreen" class="overlay" aria-live="polite">
+        <h2>Game Over</h2>
+        <p>Final Score: <span id="finalScore">0</span></p>
+        <button id="restartBtn" class="action-btn">Restart</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
